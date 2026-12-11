@@ -31,15 +31,15 @@
     ],
     "post-install": [
       "install -Dm755 ./target/release/bodev -t /app/bin/",
-      "install -Dm644 dist/fr.sgued.bodev.metainfo.xml /app/share/appdata/fr.sgued.bodev.metainfo.xml",
-      "install -Dm644 dist/fr.sgued.bodev.desktop /app/share/applications/fr.sgued.bodev.desktop",
+      "install -Dm644 target/xdgen/fr.sgued.bodev.metainfo.xml /app/share/appdata/fr.sgued.bodev.metainfo.xml",
+      "install -Dm644 target/xdgen/fr.sgued.bodev.desktop /app/share/applications/fr.sgued.bodev.desktop",
       "install -Dm644 assets/icon.svg /app/share/icons/hicolor/scalable/apps/fr.sgued.bodev.svg"
     ],
     "sources": [
       "generated-sources.json",
       {
           "type": "git",
-          "commit": "779183edfb39f3a5177b63e64a693f6f1ae8cbbe",
+          "commit": "e6e9436861937ebebebc4a8711b65d00d5b079ba",
           "url": "https://codeberg.org/sgued/bodev.git"
       }
     ]
